@@ -1,0 +1,63 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01m8bgfdzyzj4n0ws7avcsekm7
+  slug: monday
+  slug_aliases: []
+  name: monday.com
+  domains:
+    - value: monday.com
+      role: primary
+      valid_from: 2026-11-26T08:45:11.000Z
+  category: productivity
+profile:
+  description: monday.com provides monday dev for product teams to plan roadmaps, run sprints, track performance, and ship products quickly in one unified platform.
+  summary: monday.com offers monday dev, a platform for product teams to plan roadmaps, execute sprints, track performance, and ship products with total visibility in one place.
+  links:
+    site: https://monday.com
+sources:
+  - source_id: src_add4d483f6893d93dbd5a96a32279844b3e2670307d61b8b026d218a88be53df
+    url: https://monday.com/ap/devforstartups
+programs:
+  - program_id: prg_01m8bgfdzyr5vx9fn0yns2ns9g
+    program_slug: monday-dev-for-startups
+    program_slug_aliases: []
+    title: monday dev for startups
+    summary: monday dev for startups gives early-stage startups 10 monday dev seats at $2 per seat per month for the first year, saving over $2,000 in the first year.
+    source_ids:
+      - src_add4d483f6893d93dbd5a96a32279844b3e2670307d61b8b026d218a88be53df
+offers:
+  - offer_id: off_01m8bgfdzy4hk2gvj8bk96q2nh
+    program_id: prg_01m8bgfdzyr5vx9fn0yns2ns9g
+    offer_slug: monday-dev-startup-seats
+    offer_slug_aliases: []
+    title: monday dev for startups
+    summary: Early-stage VC-backed startups founded within the last two years receive 10 monday dev seats at $2 per seat per month for the first year, saving over $2,000 in the first year.
+    lifecycle:
+      status: active
+      effective_from: 2026-11-26T08:45:11.000Z
+    economics:
+      consideration:
+        kind: fixed
+        amount:
+          currency: USD
+          minor_units: 24000
+        description: "One-time payment for the first year: 10 seats at $2 per seat per month (10 x $2 x 12 months = $240), paid via a one-time payment link."
+      benefits:
+        - benefit_id: ben_primary
+          description: 10 monday dev seats with access to all features at $2 per seat per month for the first year, saving over $2,000 in the first year.
+          kind: other
+    eligibility:
+      rule:
+        kind: manual
+        criterion_id: cri_01
+        statement: The startup must have been founded within the last two years and be VC-backed, have up to 50 employees, and not have non-trial accounts for monday dev, monday CRM, monday services, or monday work management products.
+        reason: not-machine-evaluable
+    roles:
+      terms_authority_entity_id: ent_01m8bgfdzyzj4n0ws7avcsekm7
+      access_operator_entity_id: ent_01m8bgfdzyzj4n0ws7avcsekm7
+    access:
+      availability: public
+      method: form
+      url: https://monday.com/ap/devforstartups
+    source_ids:
+      - src_add4d483f6893d93dbd5a96a32279844b3e2670307d61b8b026d218a88be53df
